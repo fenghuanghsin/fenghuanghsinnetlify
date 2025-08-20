@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://fenghuanghsinnetlify.netlify.app/sitemap.xml
